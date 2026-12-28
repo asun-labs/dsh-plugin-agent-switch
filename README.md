@@ -18,7 +18,7 @@ Install the Agent Switch plugin as `@asun-labs/dsh-plugin-agent-switch`. Existin
 ## Requirements
 
 - Node.js `^22.19.0` or `>=24.0.0`
-- A DeepSeek Harness build with the `0.1.5` or `0.1.7` client slot and connection APIs
+- DeepSeek Harness `0.3.0-rc.4` or a compatible `0.1.5` or `0.1.7` build
 - `agent-switch` installed on the Host PATH (`agent-switch --help`)
 - At least one target coding CLI installed on the Host PATH
 
